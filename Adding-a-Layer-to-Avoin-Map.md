@@ -48,8 +48,7 @@ In computing, GeoServer is an open-source server written in Java that allows use
 
 # Next.js
 Next.js is an open-source web development framework created by Vercel enabling React-based web applications with server-side rendering and generating static websites. 
-> In the Next application, you can use a new layer by editing the LyerConf.ts file. For example:
-> [layerConf.ts](https://github.com/AvoinOrg/climate-map/blob/ol/src/app/app/fi-forest/layers/finlandForests/layerConf.ts)
+> In the Next application, you can use a new layer by editing the [layerConf.ts](https://github.com/AvoinOrg/climate-map/blob/ol/src/app/app/fi-forest/layers/finlandForests/layerConf.ts) file.
 > <img width="611" alt="image" src="https://user-images.githubusercontent.com/22858129/222381142-30ee9d76-12e9-4216-98f2-ea8dd0b396cd.png">
 
 
