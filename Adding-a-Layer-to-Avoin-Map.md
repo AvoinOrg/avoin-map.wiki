@@ -19,6 +19,8 @@ Postgres is a  open-source relational database management system emphasizing ext
 * e.g. import the file Postgresql: \i 'path/to/file.sql'
 * If you need to change the coordinates to geometry, you can use the following syntax:\
 SELECT ST_GeometryN(geometry, 1) FROM helsinki_buildings;
+* [Ogr2ogr](https://gdal.org/programs/ogr2ogr.html) converts simple properties between file formats and is able to import data to a database:\
+ogr2ogr -f "PostgreSQL" PG:"host=gis.avoin.org port=15432 user=user dbname=test password=password" Helsinki_buildings.json -nln Helsinki_buildings
 > <img width="990" alt="image" src="https://user-images.githubusercontent.com/22858129/222368376-a64ad835-1f85-423b-ac37-5f61ad8a1580.png">
 > <img width="385" alt="image" src="https://user-images.githubusercontent.com/22858129/222368806-fe44449f-8ff4-4dc5-ad6e-0bd5f524b4d9.png">
 
