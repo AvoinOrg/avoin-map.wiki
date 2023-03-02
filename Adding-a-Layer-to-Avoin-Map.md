@@ -1,4 +1,4 @@
-Writer: tomtom7979 (developer)
+Writer: tomtom7979 (developer) (Version. 0.1)
 
 [Avoin Git](https://github.com/AvoinOrg/)\
 OpenOrg's work instructions have been compiled into this document. These instructions are made from a QGIS, PostgreSQL and GeoServer perspective. These instructions can be used, for example, in Next map applications.
