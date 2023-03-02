@@ -25,10 +25,40 @@ QGIS is a free and open source cross-platform desktop Geographic Information Sys
 * Save Vector Layer as...
 <img width="1405" alt="image" src="https://user-images.githubusercontent.com/22858129/222367012-6a5cb557-dbbf-4c34-a428-7e7c2630baaa.png">
 
-# Postgress (ex. pgAdmin 4)
-
+# PostgreSQL (ex. pgAdmin 4)
+* e.g. export the file Postgresql: \i 'path/to/file.sql'
+* If you need to change the coordinates to geometry, you can use the following syntax\
+SELECT ST_GeometryN(geometry, 1) FROM helsinki_buildings;
 <img width="990" alt="image" src="https://user-images.githubusercontent.com/22858129/222368376-a64ad835-1f85-423b-ac37-5f61ad8a1580.png">
 <img width="385" alt="image" src="https://user-images.githubusercontent.com/22858129/222368806-fe44449f-8ff4-4dc5-ad6e-0bd5f524b4d9.png">
+
+# GeoServer
+
+<img width="163" alt="image" src="https://user-images.githubusercontent.com/22858129/222379839-13376af5-6c3c-4b09-8359-2f10f67c6b4a.png">
+<img width="310" alt="image" src="https://user-images.githubusercontent.com/22858129/222379908-bf3487b7-ac2b-4c6f-8a6c-6159656f5203.png">
+<img width="91" alt="image" src="https://user-images.githubusercontent.com/22858129/222379980-a6176353-58a1-4e7d-baec-2597e1c414bb.png">
+<img width="207" alt="image" src="https://user-images.githubusercontent.com/22858129/222380025-93a29208-8a91-462c-9fd9-9ddc7b0d96b1.png">
+<img width="339" alt="image" src="https://user-images.githubusercontent.com/22858129/222380178-6450380d-7d1f-408b-96f5-a8a969f49586.png">
+<img width="1326" alt="image" src="https://user-images.githubusercontent.com/22858129/222380268-c8edb345-552a-4156-b28d-1d40e54d6662.png">
+<img width="162" alt="image" src="https://user-images.githubusercontent.com/22858129/222380456-2b6d04ad-b812-4648-a01d-73a29052bdf6.png">
+<img width="48" alt="image" src="https://user-images.githubusercontent.com/22858129/222380493-5d170ccf-9925-4353-a71f-2a9b8172159c.png">
+* https://gis.avoin.org/geoserver/gwc/service/tms/1.0.0
+<img width="1078" alt="image" src="https://user-images.githubusercontent.com/22858129/222380562-f4cb3cb6-9d98-48cb-baca-7e3fff584610.png">
+
+# Next
+
+https://github.com/AvoinOrg/climate-map/blob/ol/src/app/app/fi-forest/layers/finlandForests/layerConf.ts
+<img width="611" alt="image" src="https://user-images.githubusercontent.com/22858129/222381142-30ee9d76-12e9-4216-98f2-ea8dd0b396cd.png">
+
+
+
+
+
+
+
+
+
+
 
 
 
