@@ -1,7 +1,7 @@
 Writer: tomtom7979 (developer) (Version. 0.1)
 
 [Avoin Git](https://github.com/AvoinOrg/)\
-OpenOrg's work instructions have been compiled into this document. These instructions are made from a QGIS, PostgreSQL and GeoServer perspective. These instructions can be used, for example, in Next map applications.
+OpenOrg's work instructions have been compiled into this document. These instructions are made from a QGIS, PostgreSQL and GeoServer perspective. These instructions can be used, for example, in Next.js map applications.
 
 # QGIS
 QGIS is a free and open source cross-platform desktop Geographic Information System application. QGIS supports viewing, editing, importing, exporting, printing and analyzing spatial data.
