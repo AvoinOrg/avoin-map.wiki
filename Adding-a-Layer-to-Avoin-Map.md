@@ -34,15 +34,15 @@ In computing, GeoServer is an open-source server written in Java that allows use
 ## Add new Layer  
 > A new Layer must be assigned to GeoServer from each database table.
 > <img width="207" alt="image" src="https://user-images.githubusercontent.com/22858129/222380025-93a29208-8a91-462c-9fd9-9ddc7b0d96b1.png">
-> * Calculate the coordinates:
+> Calculate the coordinates:
 > <img width="334" alt="image" src="https://user-images.githubusercontent.com/22858129/222384289-93585048-0a92-4703-89dd-a07d8a7d5d2b.png">
-> * You can customize the features:
+> You can customize the features:
 > <img width="1314" alt="image" src="https://user-images.githubusercontent.com/22858129/222384793-437a055f-7e5e-4075-9c51-20ee8ed50449.png">
-> * Select the correct file image formats and set the correct zoom levels:
+> Select the correct file image formats and set the correct zoom levels:
 > <img width="162" alt="image" src="https://user-images.githubusercontent.com/22858129/222380456-2b6d04ad-b812-4648-a01d-73a29052bdf6.png">
 > <img width="1328" alt="image" src="https://user-images.githubusercontent.com/22858129/222385264-26b3f7eb-8421-42c2-89e6-fb612eb981e5.png">
 > <img width="48" alt="image" src="https://user-images.githubusercontent.com/22858129/222380493-5d170ccf-9925-4353-a71f-2a9b8172159c.png">
-> * Save and you have a new tilemap in use:
+> Save and you have a new tilemap in use:
 > https://gis.avoin.org/geoserver/gwc/service/tms/1.0.0
 > <img width="1078" alt="image" src="https://user-images.githubusercontent.com/22858129/222380562-f4cb3cb6-9d98-48cb-baca-7e3fff584610.png">
 
