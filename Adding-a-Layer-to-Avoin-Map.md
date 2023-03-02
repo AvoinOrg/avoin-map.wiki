@@ -16,14 +16,14 @@ QGIS is a free and open source cross-platform desktop Geographic Information Sys
 
 # PostgreSQL (ex. pgAdmin 4)
 Postgres is a  open-source relational database management system emphasizing extensibility and SQL compliance.
-> e.g. import the file Postgresql: \i 'path/to/file.sql'
-> If you need to change the coordinates to geometry, you can use the following syntax\
-> SELECT ST_GeometryN(geometry, 1) FROM helsinki_buildings;
+* e.g. import the file Postgresql: \i 'path/to/file.sql'
+* If you need to change the coordinates to geometry, you can use the following syntax:\
+SELECT ST_GeometryN(geometry, 1) FROM helsinki_buildings;
 > <img width="990" alt="image" src="https://user-images.githubusercontent.com/22858129/222368376-a64ad835-1f85-423b-ac37-5f61ad8a1580.png">
 > <img width="385" alt="image" src="https://user-images.githubusercontent.com/22858129/222368806-fe44449f-8ff4-4dc5-ad6e-0bd5f524b4d9.png">
 
 # GeoServer
-In computing, GeoServer is an open-source server written in Java that allows users to share, process and edit geospatial data. 
+GeoServer is an open-source server written in Java that allows users to share, process and edit geospatial data. 
 > [AvoinGeoServer](https://gis.avoin.org/geoserver/)
 > <img width="163" alt="image" src="https://user-images.githubusercontent.com/22858129/222379839-13376af5-6c3c-4b09-8359-2f10f67c6b4a.png">
 > <img width="310" alt="image" src="https://user-images.githubusercontent.com/22858129/222379908-bf3487b7-ac2b-4c6f-8a6c-6159656f5203.png">
