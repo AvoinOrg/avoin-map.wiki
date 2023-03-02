@@ -36,7 +36,7 @@ A new Layer must be assigned to GeoServer from each database table.
 > <img width="207" alt="image" src="https://user-images.githubusercontent.com/22858129/222380025-93a29208-8a91-462c-9fd9-9ddc7b0d96b1.png">
 Calculate the coordinates:
 > <img width="334" alt="image" src="https://user-images.githubusercontent.com/22858129/222384289-93585048-0a92-4703-89dd-a07d8a7d5d2b.png">
-You can customize the features:
+You can customize the features, the geometry should be set as follows::
 > <img width="1314" alt="image" src="https://user-images.githubusercontent.com/22858129/222384793-437a055f-7e5e-4075-9c51-20ee8ed50449.png">
 Select the correct file image formats and set the correct zoom levels:
 > <img width="162" alt="image" src="https://user-images.githubusercontent.com/22858129/222380456-2b6d04ad-b812-4648-a01d-73a29052bdf6.png">
@@ -48,7 +48,7 @@ https://gis.avoin.org/geoserver/gwc/service/tms/1.0.0
 
 # Next.js
 Next.js is an open-source web development framework created by Vercel enabling React-based web applications with server-side rendering and generating static websites. 
-In the Next application, you can use a new layer by editing the [layerConf.ts](https://github.com/AvoinOrg/climate-map/blob/ol/src/app/app/fi-forest/layers/finlandForests/layerConf.ts) file.
+In the Next application, you can use a new layer by editing the [layerConf.ts](https://github.com/AvoinOrg/climate-map/blob/ol/src/app/app/fi-forest/layers/finlandForests/layerConf.ts) -file.
 > <img width="611" alt="image" src="https://user-images.githubusercontent.com/22858129/222381142-30ee9d76-12e9-4216-98f2-ea8dd0b396cd.png">
 
 
