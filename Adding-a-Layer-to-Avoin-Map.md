@@ -12,7 +12,7 @@ OpenOrg's work instructions have been compiled into this document.
 QGIS is a free and open source cross-platform desktop Geographic Information System application. QGIS supports viewing, editing, importing, exporting, printing and analyzing spatial data.
 
 1. 
-* Select a level from the list and click the right mouse button.
+* Select a layer from the list and click the right mouse button.
 * Select Export --> save Features As ... 
 <img width="361" alt="image" src="https://user-images.githubusercontent.com/22858129/222358662-369e6e20-eb22-4745-aa62-1757600116b6.png">
 
